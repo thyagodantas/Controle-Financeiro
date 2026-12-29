@@ -1,29 +1,30 @@
 # Controle Financeiro
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.1.
+Personal finance app: add income and expenses, list them and delete them. Angular 17 on the front end, Express with SQLite on the API. Study project.
 
-## Development server
+*Aplicativo de finanças pessoais: adicione, liste e apague entradas e saídas. Angular 17 na tela e Express com SQLite na API. Projeto de estudo.*
 
-Run `npm start` for start api and database and
+## Run / Como rodar
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+API, on port 3000 / na porta 3000:
 
-## Code scaffolding
+```bash
+cd api
+npm install
+npm start
+```
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Front end, on / em http://localhost:4200:
 
-## Build
+```bash
+npm install
+npm start
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Structure / Estrutura
 
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+| Path | |
+| --- | --- |
+| `src/app` | Angular components and the data service / componentes Angular e serviço de dados |
+| `api/app.ts` | Routes to add, list and delete / rotas para adicionar, listar e apagar |
+| `api/db` | SQLite database / banco SQLite |
